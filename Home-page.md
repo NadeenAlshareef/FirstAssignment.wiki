@@ -3,8 +3,7 @@
 First table 
 | First Header  | Second Header |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| first column  | second column |
 
 ## Second headline 
 ### Third headline  
